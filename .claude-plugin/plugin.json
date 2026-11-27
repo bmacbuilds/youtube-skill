@@ -1,0 +1,14 @@
+{
+  "name": "youtube",
+  "description": "Eleven commands that run your YouTube channel with you: scripts with a scored hook, the title and thumbnail as one pair, an edit list from your transcript, where viewers leave, Shorts, descriptions, chapters, your week and your comments. It writes; you upload.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Brian MacDonald",
+    "url": "https://github.com/bmacbuilds"
+  },
+  "homepage": "https://github.com/bmacbuilds/youtube-skill",
+  "repository": "https://github.com/bmacbuilds/youtube-skill",
+  "license": "MIT",
+  "keywords": ["claude-code", "claude-skills", "youtube", "video", "scripts", "content", "creators"],
+  "skills": "./"
+}
