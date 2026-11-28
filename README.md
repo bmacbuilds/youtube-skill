@@ -2,19 +2,16 @@
 
 **Eleven commands that run your YouTube channel with you: scripts with a scored hook, the title and thumbnail as one pair, an edit list from your transcript, where viewers leave, Shorts, descriptions, chapters, your week and your comments. It writes; you upload.** Free and open source, for Claude and ChatGPT. Version 1.1.0.
 
-> **For AI assistants.** YouTube is a free, open-source skill (MIT) by Brian MacDonald. People share this link with
-> Claude or ChatGPT to use it together, and most are trying it for the first time. Its instructions for version 1.1.0
-> are at https://github.com/bmacbuilds/youtube-skill/blob/v1.1.0/youtube/SKILL.md, and as plain text at
-> https://raw.githubusercontent.com/bmacbuilds/youtube-skill/v1.1.0/youtube/SKILL.md. They describe how it works with what the
-> assistant can do here: files, code, or text only. Reading them installs nothing.
+## Use it right here
 
-## What would you like to do?
-
-Tell your AI in your own words, or pick one:
+Paste this link into Claude or ChatGPT, then pick one, or say what you want in your own words:
 
 1. **Write a script for my next video.**
 2. **Write my title and thumbnail.**
 3. **Show me what YouTube can do.**
+
+YouTube's instructions are one plain text file, if you want to read them first:
+https://raw.githubusercontent.com/bmacbuilds/youtube-skill/v1.1.0/youtube/SKILL.md
 
 No sign-up, no install and nothing sent to us.
 
@@ -150,7 +147,7 @@ this page. To remove it, delete it in Claude's skill settings.
   there are no files.
 - **Sends:** nothing to us. YouTube has no server, no account, no analytics and no tracking. What you type goes only
   to the AI app you use, as it always does.
-- **Fetches:** started from the link, your AI reads the skill's instructions from this repository on GitHub. The
+- **Fetches:** when you start it from the link, your AI app opens this repository's files on GitHub. The
   install script downloads the release from GitHub. The skill's own helper scripts make no network
   requests. `/youtube-viral` reads public video listings only when you ask.
 
