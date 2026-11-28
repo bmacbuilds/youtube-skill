@@ -12,7 +12,7 @@ The retention graph is the only honest feedback YouTube gives you. Almost nobody
 
 ```bash
 python3 retention.py retention.csv --duration 600
-python3 retention.py retention.csv --transcript transcript.srt
+python3 retention.py retention.csv --duration 600 --transcript transcript.srt   # --duration: the video length in seconds
 ```
 
 **If you cannot run code here** (a chat with no tools), say so once, read the curve from the numbers they paste, by hand, and say it is by hand, and never show a score a tool did not produce;

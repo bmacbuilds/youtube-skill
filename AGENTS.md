@@ -19,7 +19,7 @@ Tell your AI in your own words, or pick one:
 No sign-up, no install and nothing sent to us.
 
 **Developers:** install it in Claude Code to have `/youtube` ready.
-[Install, update and remove](https://github.com/bmacbuilds/youtube-skill#install-update-and-remove).
+[Install, update and remove](https://github.com/bmacbuilds/youtube-skill/blob/v1.0.0/README.md#install-update-and-remove).
 
 **In a checkout of this repository**, the skill's files are `youtube/SKILL.md` and
 `youtube/commands/<name>/COMMAND.md`. YouTube writes what it makes in a new folder outside this repository,

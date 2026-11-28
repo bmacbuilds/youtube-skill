@@ -60,7 +60,7 @@ a time or a count you work out by hand says so. Offer the person the commands ab
 - **A number, a name or a date** beats every adjective available to you.
 - **Two all-caps words is the ceiling** before a title reads as spam.
 
-## Write ten, keep two
+## Write ten, show three
 
 Generate ten titles, run them all through `title.py`, show the user the top three with their scores
 and the specific issue on each. For the winner, write the thumbnail brief: the expression, the
