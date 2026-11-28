@@ -35,8 +35,18 @@ def load(path):
             cur = [parse_ts(m.group(1)), parse_ts(m.group(2)), []]
             cues.append(cur)
         elif cur is not None and line.strip() and not line.strip().isdigit():
-            cur[2].append(line.strip())
+            text = re.sub(r"<[^>]*>", "", line).strip()   # VTT inline tags: <c>, <00:00:01.000>, <v Name>
+            if text: cur[2].append(text)
     return [(a, b, " ".join(t)) for a, b, t in cues if t]
+
+def positional(args, valued):
+    """The arguments that are neither a flag nor the value after a flag in `valued`, in any order."""
+    out, skip = [], False
+    for x in args:
+        if skip: skip = False; continue
+        if x in valued: skip = True; continue
+        if not x.startswith("--"): out.append(x)
+    return out
 
 def norm(t): return re.sub(r"[^a-z ]", "", t.lower()).split()
 
@@ -44,7 +54,7 @@ def main():
     a = sys.argv[1:]
     as_json = "--json" in a; a = [x for x in a if x != "--json"]
     floor = float(a[a.index("--floor") + 1]) if "--floor" in a else 0.45
-    a = [x for x in a if not x.startswith("--") and not re.match(r"^[\d.]+$", x)]
+    a = positional(a, {"--floor"})
     if not a or not os.path.exists(a[0]): print(__doc__); sys.exit(1)
     cues = load(a[0])
     if not cues: print("no cues found - is this an srt, vtt or whisper json?"); sys.exit(1)

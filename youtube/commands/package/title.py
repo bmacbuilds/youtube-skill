@@ -22,6 +22,15 @@ STOP = {"the","a","an","of","for","to","in","on","and","or","is","are","with","y
 
 def words(t): return re.findall(r"[a-z0-9']+", t.lower())
 
+def positional(args, valued):
+    """The arguments that are neither a flag nor the value after a flag in `valued`, in any order."""
+    out, skip = [], False
+    for x in args:
+        if skip: skip = False; continue
+        if x in valued: skip = True; continue
+        if not x.startswith("--"): out.append(x)
+    return out
+
 def check(title, thumb=None):
     t = title.strip()
     n = len(t)
@@ -66,10 +75,11 @@ def main():
     a = sys.argv[1:]
     as_json = "--json" in a; a = [x for x in a if x != "--json"]
     thumb = a[a.index("--thumb") + 1] if "--thumb" in a else None
+    files = positional(a, {"--thumb", "--title"})
     if "--title" in a:
         rows = [check(a[a.index("--title") + 1], thumb)]
-    elif a and os.path.exists(a[0]):
-        rows = [check(l, thumb) for l in open(a[0]).read().splitlines() if l.strip()]
+    elif files and os.path.exists(files[0]):
+        rows = [check(l, thumb) for l in open(files[0], encoding="utf-8").read().splitlines() if l.strip()]
     else:
         print(__doc__); sys.exit(1)
     rows.sort(key=lambda r: -r["score"])

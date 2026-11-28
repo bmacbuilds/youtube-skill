@@ -15,12 +15,13 @@ summariser.
 """
 import json, os, re, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "edit"))
-from deadair import load, parse_ts  # noqa: E402  (same parser, one implementation)
+from deadair import load, parse_ts, positional  # noqa: E402  (same parser, one implementation)
 
 STOP = set("the a an of for to in on and or is are was were be been with this that it as at by from "
            "you your i my we our they them he she but so if then than there here what which who how "
            "when where why not no yes do does did just really very like about into over out up down "
-           "can could will would should have has had get got make made go going went one two".split())
+           "can could will would should have has had get got make made go going went one two "
+           "yeah okay right gonna basically actually literally thing things thanks".split())
 
 def keywords(text):
     return {w for w in re.findall(r"[a-z']{4,}", text.lower()) if w not in STOP}
@@ -33,7 +34,7 @@ def main():
     a = sys.argv[1:]
     as_json = "--json" in a; a = [x for x in a if x != "--json"]
     target = int(a[a.index("--target") + 1]) if "--target" in a else 7
-    a = [x for x in a if not x.startswith("--") and not x.isdigit()]
+    a = positional(a, {"--target"})
     if not a or not os.path.exists(a[0]): print(__doc__); sys.exit(1)
     cues = load(a[0])
     if len(cues) < 6: print("too few cues to chapter"); sys.exit(1)

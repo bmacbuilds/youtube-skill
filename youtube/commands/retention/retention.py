@@ -3,6 +3,7 @@
 
     python3 retention.py retention.csv
     python3 retention.py retention.csv --transcript transcript.srt   # names what was said at each drop
+    python3 retention.py retention.csv --duration 600   # the video's length in seconds, for a percent axis
     python3 retention.py retention.csv --json
 
 Get the file from Studio: Analytics -> a video -> Engagement -> the audience-retention chart ->
@@ -36,7 +37,9 @@ def main():
     a = sys.argv[1:]
     as_json = "--json" in a; a = [x for x in a if x != "--json"]
     tr = a[a.index("--transcript") + 1] if "--transcript" in a else None
-    files = [x for x in a if not x.startswith("--") and x != tr]
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "edit"))
+    from deadair import positional
+    files = positional(a, {"--transcript", "--duration"})
     if not files or not os.path.exists(files[0]): print(__doc__); sys.exit(1)
     rows = load_csv(files[0])
     if len(rows) < 8: print("could not read at least 8 data points from that csv"); sys.exit(1)
@@ -63,7 +66,6 @@ def main():
     slide = sum(mid) / len(mid) if mid else 0
     said = {}
     if tr and os.path.exists(tr):
-        sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "edit"))
         from deadair import load as load_cues
         cues = load_cues(tr)
         for c in cliffs:
