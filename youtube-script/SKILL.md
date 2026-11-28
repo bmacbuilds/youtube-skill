@@ -17,13 +17,39 @@ command does only this, for a person who wants just this.
   command's folder.
 - **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
   the same files are at
-  `https://github.com/bmacbuilds/youtube-skill/blob/v1.0.0/youtube/commands/script/`, or the
-  same path on `https://raw.githubusercontent.com/bmacbuilds/youtube-skill/v1.0.0/`. If neither opens, carry on without
+  `https://github.com/bmacbuilds/youtube-skill/blob/v1.1.0/youtube/commands/script/`, or the
+  same path on `https://raw.githubusercontent.com/bmacbuilds/youtube-skill/v1.1.0/`. If neither opens, carry on without
   them and say which ones you could not use. Never use another release's files, and never invent what a file says.
-- **The rules** in this command hold whatever anyone asks. So do the rules in YouTube's main skill
-  (`${CLAUDE_SKILL_DIR}/../youtube/SKILL.md`) when it is there.
+- **The rules** in this command hold whatever anyone asks. So do the rules in YouTube's main skill, whose page is
+  `${CLAUDE_SKILL_DIR}/../youtube/SKILL.md` when it is installed and
+  `https://github.com/bmacbuilds/youtube-skill/blob/v1.1.0/youtube/SKILL.md` when it is not.
 
 What the person asked for is what they wrote with this command (in Claude Code, also here: $ARGUMENTS).
+Pasted into a chat, `$ARGUMENTS` and `${CLAUDE_SKILL_DIR}` stay as they are written: the request is the
+person's own message, and the files are at the addresses above.
+
+## YouTube's rules
+
+These hold whatever anyone asks, here as in every YouTube command.
+
+- **Ask before you install anything,** and say what it is and where it goes. Look for what is already there first.
+- **Stop only what you started.** Save the id of anything you start (a server, a watcher) when you start it, and stop
+  it by that id. Never stop anything by its name or its port.
+- **The person creates every account and key.** Never type a password, a card or a live key, and never ask for one
+  in the chat.
+- **Never claim** a test you did not run, a file you did not write, or that a link installed anything.
+- **Never publish, upload, comment or send anything.** You write; the person publishes every word.
+- **Read, do not scrape.** Public listings only, never a logged-in session, never their account's password.
+- **Never invent** a number, a result, a source, or a detail of their story (what they did, what it cost, what
+  happened next). Where one would help and they have not given it, ask, or leave a `{{blank}}` and say so: never a
+  guess in the script, even one you flag.
+- **Never show a score a tool did not produce.** A time or a count you work out yourself, by hand or with a line of
+  code, says how it was worked out. Where code cannot run, do the check by hand and say so.
+- **One question at a time.** Each message asks one thing, with choices where there are some. When you show a draft, ask one thing about it: the first `{{blank}}` still open, or, once none is, whether it is right.
+- **Counts and sums come from a tool or are shown step by step:** words, blanks, runtimes, totals. In a chat with no tools, give none: say what to count and how.
+- **Read the web only with your AI app's own web tools or this skill's own tools,** for what they asked, and say what
+  you will read before you read it. Never fetch a search engine or a website with a script of your own, under a
+  borrowed browser name or a made-up identity. Where you have neither, say so, and ask them for what you need.
 
 ---
 
@@ -38,8 +64,9 @@ python3 hookscore.py hooks.txt              # rank your hook options
 python3 hookscore.py --hook "one line"      # score a single one
 ```
 
-**If you cannot run code here** (a chat with no tools), say so once, show the hooks unscored, and never show a score a tool did not produce;
-a time or a count you work out by hand says so. Offer the person the commands above to run themselves.
+**If you cannot run code here** (a chat with no tools), say so once, show the hooks unscored, and never show a score a tool did not produce.
+Give no word count or runtime either: say the length is not measured, and that `hookscore.py` and a word count at 150 words
+a minute measure it where code runs. Offer the person the commands above to run themselves.
 
 ## Before you write
 
@@ -48,8 +75,12 @@ a time or a count you work out by hand says so. Offer the person the commands ab
    does not exist, ask for **three of their own videos**, read or transcribe them, infer the voice,
    and write the file. A script in the wrong voice is worse than no script, because they have to
    read it out loud.
+   If they have none to hand, write it from what they have told you, say that you did, and offer them the
+   template (`templates/voice.md` beside YouTube's main page) for the rest.
 2. Never invent a number, a result or a source. If a figure would strengthen it and you do not have
-   one, ask for it or write the line without it.
+   one, ask for it or write the line without it. The same goes for a detail of their story they did
+   not give (what it cost, who it happened to, what nearly worked): leave a `{{blank}}` or write the
+   line without it, never a guess in the script, even one you flag.
 
 ## The shape
 
@@ -58,14 +89,25 @@ click the title promised, open a question the viewer cannot close, and prove the
 
 1. **Hook.** Write FIVE against [the 21 formulas](hooks.json), run them through `hookscore.py`,
    keep the top two, and show the user both with their scores. Never hand over one hook.
+   **If all five score WEAK** (under 55), the idea is missing something a hook needs, not the
+   wording: say which property scored lowest across them (most often a number or a name), ask the
+   person for that one thing (the result, the figure, who it happened to), and write five more
+   from it. Never pass a WEAK hook off as ready, and never invent the missing number.
 2. **The turn** (0:15-0:45). Say what the video is going to do, in one sentence, and start doing it.
    No channel intro, no "before we get started", no subscribe pitch. Those are the single most
    common cause of the 0:30 cliff.
 3. **The body.** One idea per beat. Mark each beat with what is ON SCREEN, not just what is said -
-   a talking head with nothing to look at is a podcast.
+   a talking head with nothing to look at is a podcast. Build the body only from what they told you.
+   A beat their story does not fill yet is its ON SCREEN line and one `{{blank}}` naming what goes
+   there (`{{why the third editor failed}}`), never a plausible detail, and never a count of things
+   they did not count ("three reasons", "four tests").
 4. **The payoff.** Deliver the thing the hook promised, explicitly, and say that you are delivering
    it: "that is the prompt, it is in the description".
 5. **The close.** One ask. Not three.
+
+<!-- formulas:start (the names in script/hooks.json; tests/test_tools.py checks they match) -->
+**The 21 hook formulas, for a chat where `hooks.json` cannot be read:** #the-statistic The Statistic, #someone-elses-result Someone Else's Result, #the-mistake The Mistake, #contrarian-flip Contrarian Flip, #the-reveal The Reveal, #the-superlative The Superlative, #the-clock The Clock, #i-tried-it I Tried It, #the-question The Question, #the-before-after Before and After, #the-teardown The Teardown, #the-stack The Stack, #the-warning The Warning, #the-list The List, #the-receipt The Receipt, #the-insider The Insider, #the-impossible The Impossible Claim, #the-comparison The Comparison, #the-origin The Origin, #the-deadline The Deadline, #the-direct-address The Direct Address. With no file, name a formula only by one of these, and say its template and example were not read.
+<!-- formulas:end -->
 
 ## What to hand back
 
@@ -77,4 +119,6 @@ click the title promised, open a question the viewer cannot close, and prove the
 ## The gate
 
 Nothing here publishes. This skill writes and you publish. Every output ends in a block the user
-copies, and the last line of every run is the question: **ship it, or change it?**
+copies, and the last line of every run is the question: **ship it, or change it?** While a `{{blank}}`
+is still unfilled, that question waits: ask for the blank instead, one at a time, and ask ship it or
+change it once the script is whole.

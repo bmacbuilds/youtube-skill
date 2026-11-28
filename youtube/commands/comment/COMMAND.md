@@ -18,6 +18,8 @@ decide whether a thread becomes a conversation other people read.
    does not exist, ask for **three of their own videos**, read or transcribe them, infer the voice,
    and write the file. A script in the wrong voice is worse than no script, because they have to
    read it out loud.
+   If they have none to hand, write it from what they have told you, say that you did, and offer them the
+   template (`templates/voice.md` beside YouTube's main page) for the rest.
 2. Never invent a number, a result or a source. If a figure would strengthen it and you do not have
    one, ask for it or write the line without it.
 

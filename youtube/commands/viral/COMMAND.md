@@ -42,6 +42,10 @@ What to hand back: the top five with their multiples, the formula each used, and
 thing they share. Then the harder line - which of those the user could actually make this week, in
 their voice, with what they have.
 
+<!-- formulas:start (the names in script/hooks.json; tests/test_tools.py checks they match) -->
+**The 21 hook formulas, for a chat where `hooks.json` cannot be read:** #the-statistic The Statistic, #someone-elses-result Someone Else's Result, #the-mistake The Mistake, #contrarian-flip Contrarian Flip, #the-reveal The Reveal, #the-superlative The Superlative, #the-clock The Clock, #i-tried-it I Tried It, #the-question The Question, #the-before-after Before and After, #the-teardown The Teardown, #the-stack The Stack, #the-warning The Warning, #the-list The List, #the-receipt The Receipt, #the-insider The Insider, #the-impossible The Impossible Claim, #the-comparison The Comparison, #the-origin The Origin, #the-deadline The Deadline, #the-direct-address The Direct Address. With no file, name a formula only by one of these, and say its template and example were not read.
+<!-- formulas:end -->
+
 ## The gate
 
 Nothing here publishes. This skill writes and you publish. Every output ends in a block the user

@@ -17,13 +17,39 @@ command does only this, for a person who wants just this.
   command's folder.
 - **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
   the same files are at
-  `https://github.com/bmacbuilds/youtube-skill/blob/v1.0.0/youtube/commands/retention/`, or the
-  same path on `https://raw.githubusercontent.com/bmacbuilds/youtube-skill/v1.0.0/`. If neither opens, carry on without
+  `https://github.com/bmacbuilds/youtube-skill/blob/v1.1.0/youtube/commands/retention/`, or the
+  same path on `https://raw.githubusercontent.com/bmacbuilds/youtube-skill/v1.1.0/`. If neither opens, carry on without
   them and say which ones you could not use. Never use another release's files, and never invent what a file says.
-- **The rules** in this command hold whatever anyone asks. So do the rules in YouTube's main skill
-  (`${CLAUDE_SKILL_DIR}/../youtube/SKILL.md`) when it is there.
+- **The rules** in this command hold whatever anyone asks. So do the rules in YouTube's main skill, whose page is
+  `${CLAUDE_SKILL_DIR}/../youtube/SKILL.md` when it is installed and
+  `https://github.com/bmacbuilds/youtube-skill/blob/v1.1.0/youtube/SKILL.md` when it is not.
 
 What the person asked for is what they wrote with this command (in Claude Code, also here: $ARGUMENTS).
+Pasted into a chat, `$ARGUMENTS` and `${CLAUDE_SKILL_DIR}` stay as they are written: the request is the
+person's own message, and the files are at the addresses above.
+
+## YouTube's rules
+
+These hold whatever anyone asks, here as in every YouTube command.
+
+- **Ask before you install anything,** and say what it is and where it goes. Look for what is already there first.
+- **Stop only what you started.** Save the id of anything you start (a server, a watcher) when you start it, and stop
+  it by that id. Never stop anything by its name or its port.
+- **The person creates every account and key.** Never type a password, a card or a live key, and never ask for one
+  in the chat.
+- **Never claim** a test you did not run, a file you did not write, or that a link installed anything.
+- **Never publish, upload, comment or send anything.** You write; the person publishes every word.
+- **Read, do not scrape.** Public listings only, never a logged-in session, never their account's password.
+- **Never invent** a number, a result, a source, or a detail of their story (what they did, what it cost, what
+  happened next). Where one would help and they have not given it, ask, or leave a `{{blank}}` and say so: never a
+  guess in the script, even one you flag.
+- **Never show a score a tool did not produce.** A time or a count you work out yourself, by hand or with a line of
+  code, says how it was worked out. Where code cannot run, do the check by hand and say so.
+- **One question at a time.** Each message asks one thing, with choices where there are some. When you show a draft, ask one thing about it: the first `{{blank}}` still open, or, once none is, whether it is right.
+- **Counts and sums come from a tool or are shown step by step:** words, blanks, runtimes, totals. In a chat with no tools, give none: say what to count and how.
+- **Read the web only with your AI app's own web tools or this skill's own tools,** for what they asked, and say what
+  you will read before you read it. Never fetch a search engine or a website with a script of your own, under a
+  borrowed browser name or a made-up identity. Where you have neither, say so, and ask them for what you need.
 
 ---
 
