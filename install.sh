@@ -14,7 +14,7 @@ set -euo pipefail
 
 NAME="youtube"
 FALLBACK="bmac-youtube"
-RELEASE_URL="${YOUTUBE_RELEASE_URL:-https://github.com/bmacbuilds/youtube-skill/archive/refs/tags/v1.2.0.tar.gz}"
+RELEASE_URL="${YOUTUBE_RELEASE_URL:-https://github.com/bmacbuilds/youtube-skill/archive/refs/tags/v1.3.0.tar.gz}"
 MARKER=".youtube-install"
 COMMANDS="script package edit comment plan viral retention shorts seo chapters audit"   # written by scripts/sync.py from skill.json
 FROM="" UPDATE=0 REPLACE=0 ASSUME_YES=0

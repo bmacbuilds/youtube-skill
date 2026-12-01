@@ -19,7 +19,7 @@ param(
 $ErrorActionPreference = "Stop"
 $Fallback = "bmac-youtube"
 $ReleaseUrl = if ($env:YOUTUBE_RELEASE_URL) { $env:YOUTUBE_RELEASE_URL } else {
-  "https://github.com/bmacbuilds/youtube-skill/archive/refs/tags/v1.2.0.zip" }
+  "https://github.com/bmacbuilds/youtube-skill/archive/refs/tags/v1.3.0.zip" }
 $Marker = ".youtube-install"
 $Commands = @("script", "package", "edit", "comment", "plan", "viral", "retention", "shorts", "seo", "chapters", "audit")   # written by scripts/sync.py from skill.json
 
