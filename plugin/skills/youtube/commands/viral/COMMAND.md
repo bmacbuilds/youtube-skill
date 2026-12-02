@@ -9,6 +9,8 @@ description: >-
 
 # Find what is working in my niche
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/youtube-skill
+
 Raw view counts rank channel size, not ideas. This ranks by **multiple over each channel's own
 median**, which is the only version of the question that is about the video.
 

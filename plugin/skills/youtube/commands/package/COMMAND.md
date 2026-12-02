@@ -9,6 +9,8 @@ description: >-
 
 # Write the title and thumbnail
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/youtube-skill
+
 The title and the thumbnail are ONE unit. Writing them separately is why most packaging fails: the
 thumbnail repeats the title, and half the click surface says the same thing twice.
 

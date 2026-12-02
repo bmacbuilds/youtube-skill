@@ -8,6 +8,8 @@ description: >-
 
 # Find the Shorts in a long video
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/youtube-skill
+
 A Short cut out of a long video is not a clip of the best moment. It is a moment that **survives
 without the video around it**, which is a much smaller set.
 

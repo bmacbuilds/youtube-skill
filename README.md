@@ -11,7 +11,7 @@ Part of the Ownbox Free Skills Library: https://www.ownbox.io/free-skills
 3. **Answer my comments.** Paste them in.
 4. **Show me what YouTube can do.**
 
-Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/youtube-skill/v1.5.0/youtube/SKILL.md
+Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/youtube-skill/v1.5.1/youtube/SKILL.md
 
 **What it sends:** nothing to us. YouTube has no server, no account, no analytics and no tracking.
 

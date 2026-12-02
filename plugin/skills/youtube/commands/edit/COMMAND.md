@@ -9,6 +9,8 @@ description: >-
 
 # Find the cuts in a recording
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/youtube-skill
+
 An edit decision list from a timestamped transcript. It prints the cuts. You apply them.
 
 ```bash

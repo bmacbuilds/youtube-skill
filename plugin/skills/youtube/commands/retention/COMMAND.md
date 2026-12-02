@@ -8,6 +8,8 @@ description: >-
 
 # Read my retention graph
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/youtube-skill
+
 The retention graph is the only honest feedback YouTube gives you. Almost nobody exports it.
 
 ```bash

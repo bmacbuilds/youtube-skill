@@ -8,6 +8,8 @@ description: >-
 
 # Audit my channel
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/youtube-skill
+
 An audit that lists twenty problems is a way of avoiding the one that matters. This ends in ONE fix.
 
 ## Before you write

@@ -9,6 +9,8 @@ description: >-
 
 # Write a video script
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/youtube-skill
+
 One idea into a script somebody finishes.
 
 One tool lives in this folder and it actually runs, with the formulas it reads. Use it. Do not eyeball the hook.

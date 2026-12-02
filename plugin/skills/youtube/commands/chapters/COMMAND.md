@@ -8,6 +8,8 @@ description: >-
 
 # Write my chapters
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/youtube-skill
+
 ```bash
 python3 chapters.py transcript.srt --target 8
 ```
