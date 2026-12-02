@@ -9,6 +9,8 @@ Run your YouTube channel with Claude or ChatGPT: scripts with a scored hook, tit
 3. **Answer my comments.** Paste them in.
 4. **Show me what YouTube can do.**
 
-Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/youtube-skill/v1.3.0/youtube/SKILL.md
+Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/youtube-skill/v1.4.0/youtube/SKILL.md
+
+**What it sends:** nothing to us. YouTube has no server, no account, no analytics and no tracking.
 
 Free and open source, by Brian MacDonald. Everything else, and how to install it in Claude Code: [MORE.md](MORE.md).
