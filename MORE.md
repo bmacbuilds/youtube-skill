@@ -1,6 +1,6 @@
 # YouTube
 
-**Eleven commands that run your YouTube channel with you: scripts with a scored hook, the title and thumbnail as one pair, an edit list from your transcript, where viewers leave, Shorts, descriptions, chapters, your week and your comments. It writes; you upload.** Free and open source, for Claude and ChatGPT. Version 1.4.0.
+**Eleven commands that run your YouTube channel with you: scripts with a scored hook, the title and thumbnail as one pair, an edit list from your transcript, where viewers leave, Shorts, descriptions, chapters, your week and your comments. It writes; you upload.** Free and open source, for Claude and ChatGPT. Version 1.5.0.
 
 No sign-up, no install and nothing sent to us.
 
@@ -10,17 +10,17 @@ the table links each one's own instructions.
 <!-- directory:start (written by scripts/sync.py) -->
 | What it does | Ask for | Command | Its instructions |
 | --- | --- | --- | --- |
-| **Write a video script** | Write a script for my next video | `/youtube-script` | [script](https://github.com/bmacbuilds/youtube-skill/blob/v1.4.0/youtube-script/SKILL.md) |
-| **Write the title and thumbnail** | Write my title and thumbnail | `/youtube-package` | [package](https://github.com/bmacbuilds/youtube-skill/blob/v1.4.0/youtube-package/SKILL.md) |
-| **Find the cuts in a recording** | Find the cuts in my recording | `/youtube-edit` | [edit](https://github.com/bmacbuilds/youtube-skill/blob/v1.4.0/youtube-edit/SKILL.md) |
-| **Reply to my comments** | Reply to my YouTube comments | `/youtube-comment` | [comment](https://github.com/bmacbuilds/youtube-skill/blob/v1.4.0/youtube-comment/SKILL.md) |
-| **Plan my uploads** | Plan my week on YouTube | `/youtube-plan` | [plan](https://github.com/bmacbuilds/youtube-skill/blob/v1.4.0/youtube-plan/SKILL.md) |
-| **Find what is working in my niche** | Find the videos working in my niche | `/youtube-viral` | [viral](https://github.com/bmacbuilds/youtube-skill/blob/v1.4.0/youtube-viral/SKILL.md) |
-| **Read my retention graph** | Tell me where viewers leave | `/youtube-retention` | [retention](https://github.com/bmacbuilds/youtube-skill/blob/v1.4.0/youtube-retention/SKILL.md) |
-| **Find the Shorts in a long video** | Find the Shorts in my video | `/youtube-shorts` | [shorts](https://github.com/bmacbuilds/youtube-skill/blob/v1.4.0/youtube-shorts/SKILL.md) |
-| **Write the description and tags** | Write my description and tags | `/youtube-seo` | [seo](https://github.com/bmacbuilds/youtube-skill/blob/v1.4.0/youtube-seo/SKILL.md) |
-| **Write my chapters** | Write chapters from my transcript | `/youtube-chapters` | [chapters](https://github.com/bmacbuilds/youtube-skill/blob/v1.4.0/youtube-chapters/SKILL.md) |
-| **Audit my channel** | Audit my channel | `/youtube-audit` | [audit](https://github.com/bmacbuilds/youtube-skill/blob/v1.4.0/youtube-audit/SKILL.md) |
+| **Write a video script** | Write a script for my next video | `/youtube-script` | [script](https://github.com/bmacbuilds/youtube-skill/blob/v1.5.0/youtube-script/SKILL.md) |
+| **Write the title and thumbnail** | Write my title and thumbnail | `/youtube-package` | [package](https://github.com/bmacbuilds/youtube-skill/blob/v1.5.0/youtube-package/SKILL.md) |
+| **Find the cuts in a recording** | Find the cuts in my recording | `/youtube-edit` | [edit](https://github.com/bmacbuilds/youtube-skill/blob/v1.5.0/youtube-edit/SKILL.md) |
+| **Reply to my comments** | Reply to my YouTube comments | `/youtube-comment` | [comment](https://github.com/bmacbuilds/youtube-skill/blob/v1.5.0/youtube-comment/SKILL.md) |
+| **Plan my uploads** | Plan my week on YouTube | `/youtube-plan` | [plan](https://github.com/bmacbuilds/youtube-skill/blob/v1.5.0/youtube-plan/SKILL.md) |
+| **Find what is working in my niche** | Find the videos working in my niche | `/youtube-viral` | [viral](https://github.com/bmacbuilds/youtube-skill/blob/v1.5.0/youtube-viral/SKILL.md) |
+| **Read my retention graph** | Tell me where viewers leave | `/youtube-retention` | [retention](https://github.com/bmacbuilds/youtube-skill/blob/v1.5.0/youtube-retention/SKILL.md) |
+| **Find the Shorts in a long video** | Find the Shorts in my video | `/youtube-shorts` | [shorts](https://github.com/bmacbuilds/youtube-skill/blob/v1.5.0/youtube-shorts/SKILL.md) |
+| **Write the description and tags** | Write my description and tags | `/youtube-seo` | [seo](https://github.com/bmacbuilds/youtube-skill/blob/v1.5.0/youtube-seo/SKILL.md) |
+| **Write my chapters** | Write chapters from my transcript | `/youtube-chapters` | [chapters](https://github.com/bmacbuilds/youtube-skill/blob/v1.5.0/youtube-chapters/SKILL.md) |
+| **Audit my channel** | Audit my channel | `/youtube-audit` | [audit](https://github.com/bmacbuilds/youtube-skill/blob/v1.5.0/youtube-audit/SKILL.md) |
 <!-- directory:end -->
 
 ## Install, update and remove
@@ -54,25 +54,25 @@ Then type `/youtube`. If another skill already uses that name, type `/youtube:yo
 **Mac or Linux.** Paste this into Terminal:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bmacbuilds/youtube-skill/v1.4.0/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/bmacbuilds/youtube-skill/v1.5.0/install.sh | bash
 ```
 
 **Windows.** Paste this into PowerShell:
 
 ```powershell
-irm https://raw.githubusercontent.com/bmacbuilds/youtube-skill/v1.4.0/install.ps1 -OutFile "$env:TEMP\youtube-install.ps1"; powershell -ExecutionPolicy Bypass -File "$env:TEMP\youtube-install.ps1"
+irm https://raw.githubusercontent.com/bmacbuilds/youtube-skill/v1.5.0/install.ps1 -OutFile "$env:TEMP\youtube-install.ps1"; powershell -ExecutionPolicy Bypass -File "$env:TEMP\youtube-install.ps1"
 ```
 
-You can read the [Mac and Linux installer](https://github.com/bmacbuilds/youtube-skill/blob/v1.4.0/install.sh) or the
-[Windows installer](https://github.com/bmacbuilds/youtube-skill/blob/v1.4.0/install.ps1) first. Each adds YouTube's own folders to
+You can read the [Mac and Linux installer](https://github.com/bmacbuilds/youtube-skill/blob/v1.5.0/install.sh) or the
+[Windows installer](https://github.com/bmacbuilds/youtube-skill/blob/v1.5.0/install.ps1) first. Each adds YouTube's own folders to
 your Claude Code skills and changes nothing else, and never replaces a skill that is not YouTube without asking you.
 
 Then open Claude Code and type `/youtube`.
 
-**Update** to this version, 1.4.0 (Mac or Linux):
+**Update** to this version, 1.5.0 (Mac or Linux):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bmacbuilds/youtube-skill/v1.4.0/install.sh | bash -s -- --update
+curl -fsSL https://raw.githubusercontent.com/bmacbuilds/youtube-skill/v1.5.0/install.sh | bash -s -- --update
 ```
 
 On Windows, add ` -Update` to the end of the Windows install line.
@@ -80,7 +80,7 @@ On Windows, add ` -Update` to the end of the Windows install line.
 **Another skill already uses `/youtube`?** Install YouTube as `/bmac-youtube` instead:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bmacbuilds/youtube-skill/v1.4.0/install.sh | bash -s -- --name bmac-youtube
+curl -fsSL https://raw.githubusercontent.com/bmacbuilds/youtube-skill/v1.5.0/install.sh | bash -s -- --name bmac-youtube
 ```
 
 On Windows, add ` -Name bmac-youtube` to the end of the Windows install line.
@@ -88,10 +88,10 @@ On Windows, add ` -Name bmac-youtube` to the end of the Windows install line.
 **Remove it.** Nothing you made with it is ever touched.
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bmacbuilds/youtube-skill/v1.4.0/uninstall.sh | bash
+curl -fsSL https://raw.githubusercontent.com/bmacbuilds/youtube-skill/v1.5.0/uninstall.sh | bash
 ```
 
-On Windows, run [uninstall.ps1](https://github.com/bmacbuilds/youtube-skill/blob/v1.4.0/uninstall.ps1) the same way as the installer.
+On Windows, run [uninstall.ps1](https://github.com/bmacbuilds/youtube-skill/blob/v1.5.0/uninstall.ps1) the same way as the installer.
 
 </details>
 
@@ -145,7 +145,7 @@ this page. To remove it, delete it in Claude's skill settings.
 
 ## Free and open source
 
-Built by **[Brian MacDonald](https://github.com/bmacbuilds)**. [MIT license](https://github.com/bmacbuilds/youtube-skill/blob/v1.4.0/LICENSE) · [Third-party notices](https://github.com/bmacbuilds/youtube-skill/blob/v1.4.0/NOTICE)
+Built by **[Brian MacDonald](https://github.com/bmacbuilds)**. [MIT license](https://github.com/bmacbuilds/youtube-skill/blob/v1.5.0/LICENSE) · [Third-party notices](https://github.com/bmacbuilds/youtube-skill/blob/v1.5.0/NOTICE)
 
 YouTube is free. Any usage limits or plan requirements are those of the AI app you use. This project is not
 affiliated with Anthropic or OpenAI; Claude and ChatGPT are trademarks of their owners.
