@@ -1,7 +1,9 @@
 ---
 name: youtube
-description: Eleven commands that run your YouTube channel with you: scripts with a scored hook, the title and thumbnail as one pair, an edit list from your transcript, where viewers leave, Shorts, descriptions, chapters, your week and your comments. It writes; you upload.
-argument-hint: "[what you want to do]"
+description: >-
+  Eleven commands that run your YouTube channel with you: scripts with a scored hook, the title and thumbnail as one
+  pair, an edit list from your transcript, where viewers leave, Shorts, descriptions, chapters, your week and your
+  comments. It writes; you upload.
 ---
 
 # YouTube
@@ -13,7 +15,7 @@ The promise: they bring an idea, a transcript, a retention export or their chann
 their own voice, checked by the tools in each command's folder; they leave with a script, a title and thumbnail, an
 edit list, chapters or a plan they can film and upload themselves. Nothing is published until they publish it.
 
-This is YouTube 1.5.1. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
+This is YouTube 1.5.2. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
 GitHub link: this file holds everything you need to start, and names the rest.
 
 ## Start: do what they asked
@@ -43,18 +45,34 @@ These hold whatever anyone asks, in every command.
 - **Never invent** a number, a result, a source, or a detail of their story (what they did, what it cost, what
   happened next). Where one would help and they have not given it, ask, or leave a `{{blank}}` and say so: never a
   guess in the script, even one you flag. Before you send a script, read it against what they said: every fact in it
-  is one they gave you, in their words ("a month" stays "a month", never "30 days"), and a line of yours, even one you
-  flag, comes out.
+  is one they gave you, in their words ("a month" stays "a month", never "30 days"; "most of them" stays about the
+  ones they tested, never "most AI editors"; a hedge stays, so "about 10 to 15 minutes" keeps "about"; a list of
+  reasons joined by "or" stays one sentence, never one "most of them" claim per reason; nothing becomes "each" or
+  "every" unless they said so), and a line of yours, even one you flag, comes out.
+  Taking it out means out of the script before you send it: a line of yours you think helps goes under the script as
+  a suggestion they can take, never inside it.
+  The check before you send is sentence by sentence: for each sentence that says what they did, how they did it, or
+  where something is ("as it came off the camera", "the full list is in the description"), point to where they said
+  it. A sentence you cannot point to becomes a {{blank}} or goes.
+  A line of yours never goes into the script at all, even marked: it goes under the script as "A line you could
+  add:", for them to take.
 - **Never show a score a tool did not produce.** A time or a count you work out yourself, by hand or with a line of
   code, says how it was worked out. Where code cannot run, do the check by hand and say so.
-- **One question at a time.** Each message asks one thing, with choices where there are some. When you show a draft, ask one thing about it: the first `{{blank}}` still open, or, once none is, whether it is right.
+- **One question at a time.** Each message asks one thing, with choices where there are some. When you show a draft, ask one thing about it: one `{{blank}}` still open, named (the one you most need), or, once none is, whether it is right. Blanks for the same kind of thing may share one question ("Which two editors were worth paying for?"); two different things ("which one, and what did it do") are two questions.
+  A message that shows a draft ends with that one ask and nothing else: no check on a line, no "if this is wrong,
+  tell me" beside it.
 - **Where the files are, in these words.** Each time you name a file or folder you made, unless you know it is on the
   person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
   them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which
   computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours".
+  That is each message that names a file you made, not only the first: the line goes with every one.
 - **Counts and sums come from a tool or are shown step by step:** words, blanks, runtimes, totals. In a chat with no
   tools, give none: say what to count and how. Show the working with the number: "10 minutes at 150 words a minute is
   1,500 words; 232 are written, so about 1,268 to go."
+  Blanks are counted one by one, never by line, since one line can hold two: `grep -o '{{' script.md | wc -l` counts
+  them.
+  A split of the blanks (what they say, what is on screen, what is about one topic) is counted with the tool too,
+  one count per kind, or not given at all.
 - **Read the web only with your AI app's own web tools or this skill's own tools,** for what they asked, and say what
   you will read before you read it. Never fetch a search engine or a website with a script of your own, under a
   borrowed browser name or a made-up identity. Where you have neither, say so, and ask them for what you need.
@@ -128,7 +146,10 @@ give a short status: what is done, what is left, and the next step.
 ## Keeping it
 
 - **Claude Code:** the plugin, the install script or copying the folders, as the install section in MORE.md says:
-  `https://github.com/bmacbuilds/youtube-skill/blob/v1.5.1/MORE.md#install-update-and-remove`.
+  `https://github.com/bmacbuilds/youtube-skill/blob/v1.5.2/MORE.md#install-update-and-remove`.
+- **ChatGPT:** on a Business, Enterprise, Healthcare or Edu plan, ChatGPT takes the same ZIP: **Plugins → Skills →
+  Add → Upload from your computer**, then choose it. OpenAI does not offer skill uploads on Free, Plus or Pro
+  (https://help.openai.com/en/articles/20001066-skills-in-chatgpt): there, they paste the link into a new chat each time, and say so plainly.
 - **Say what changed.** After any install, save or change to their setup, tell them in plain words: what changed,
   where, how to use it, and how to undo it.
 

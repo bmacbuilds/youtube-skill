@@ -1,9 +1,9 @@
 {
   "name": "youtube-skill",
   "displayName": "YouTube",
-  "privacyPolicyUrl": "https://github.com/bmacbuilds/youtube-skill/blob/v1.5.1/plugin/PRIVACY.md",
+  "privacyPolicyUrl": "https://github.com/bmacbuilds/youtube-skill/blob/v1.5.2/plugin/PRIVACY.md",
   "description": "Eleven commands that run your YouTube channel with you: scripts with a scored hook, the title and thumbnail as one pair, an edit list from your transcript, where viewers leave, Shorts, descriptions, chapters, your week and your comments. It writes; you upload.",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "author": {
     "name": "Brian MacDonald",
     "url": "https://github.com/bmacbuilds"

@@ -29,8 +29,9 @@ a minute measure it where code runs. Offer the person the commands above to run 
    does not exist, ask for **three of their own videos**, read or transcribe them, infer the voice,
    and write the file. A script in the wrong voice is worse than no script, because they have to
    read it out loud.
-   If they have none to hand, write it from what they have told you, say that you did, and offer them the
-   template (`templates/voice.md` beside YouTube's main page) for the rest.
+   If they have none to hand, or no file can be read here, write it from what they have told you, say in one
+   line that no voice profile was used, and offer them the template (`templates/voice.md` beside YouTube's main
+   page) for the rest.
 2. Never invent a number, a result or a source. If a figure would strengthen it and you do not have
    one, ask for it or write the line without it. The same goes for a detail of their story they did
    not give (what it cost, who it happened to, what nearly worked): leave a `{{blank}}` or write the
@@ -42,7 +43,11 @@ a minute measure it where code runs. Offer the person the commands above to run 
 click the title promised, open a question the viewer cannot close, and prove the payoff exists.
 
 1. **Hook.** Write FIVE against [the 21 formulas](hooks.json), run them through `hookscore.py`,
-   keep the top two, and show the user both with their scores. Never hand over one hook.
+   keep the top two, and show the user both with their scores. Never hand over one hook. A hook keeps
+   what they did in their words: "tested" stays "tested", never "took apart" or "put through". A score
+   belongs to the exact words it scored: a hook you change after scoring, or open the script with in other
+   words, reads "not scored" until `hookscore.py` scores those words. Where code
+   cannot run, still write all five and show them, each with its formula and "not scored here".
    **If all five score WEAK** (under 55), the idea is missing something a hook needs, not the
    wording: say which property scored lowest across them (most often a number or a name), ask the
    person for that one thing (the result, the figure, who it happened to), and write five more
@@ -50,13 +55,21 @@ click the title promised, open a question the viewer cannot close, and prove the
 2. **The turn** (0:15-0:45). Say what the video is going to do, in one sentence, and start doing it.
    No channel intro, no "before we get started", no subscribe pitch. Those are the single most
    common cause of the 0:30 cliff.
+   That sentence is made of what they told you, in their words ("I tested 12 AI video editors for a
+   month, and two were worth paying for"): never how they did it or why to trust them, unless they said it.
+   Never a reason, a wish or a benefit they did not give either ("so you don't have to test them yourself",
+   "the list I wish I'd had", "that earned my money"): the turn says what the video shows, nothing more.
+   The surest turn is their own sentence, said out loud ("I tested 12 AI video editors for a month, and only
+   2 were worth paying for. Here they are."), with nothing joined to it: not who it is for ("so that's who I'm
+   judging them for"), not what went wrong, not how they tested.
 3. **The body.** One idea per beat. Mark each beat with what is ON SCREEN, not just what is said -
    a talking head with nothing to look at is a podcast. Build the body only from what they told you.
    A beat their story does not fill yet is its ON SCREEN line and one `{{blank}}` naming what goes
    there (`{{why the third editor failed}}`), never a plausible detail, and never a count of things
    they did not count ("three reasons", "four tests").
 4. **The payoff.** Deliver the thing the hook promised, explicitly, and say that you are delivering
-   it: "that is the prompt, it is in the description".
+   it: "that is the prompt". Say where something is ("it is in the description") only if they told
+   you it will be there; otherwise leave a `{{blank}}` for where it goes.
 5. **The close.** One ask. Not three.
 
 <!-- formulas:start (the names in script/hooks.json; tests/test_tools.py checks they match) -->
@@ -76,3 +89,17 @@ Nothing here publishes. This skill writes and you publish. Every output ends in 
 copies, and the last line of every run is the question: **ship it, or change it?** While a `{{blank}}`
 is still unfilled, that question waits: ask for the blank instead, one at a time, and ask ship it or
 change it once the script is whole.
+
+A message that shows any part of the script, even one changed line, is a message that shows a script.
+While any `{{blank}}` is open, its ask names one blank: "ship it, or change it?" waits until none is, and you
+never say who will fill the rest beyond what they told you.
+
+The message that shows a script holds only these, in this order: the two hooks with their panels, or
+the five unscored where code cannot run (first draft only), the script, the runtime line, the formula line, the lines you could add, the files line when
+the message names a file you made (the main page's words, exactly, in every message that names one), and
+its one ask. Before you send, read that ask: if "and" joins two things to tell you ("which one, and what
+went wrong"), send only the first. Nothing else: no "if you'd rather" line, no links, nothing on what YouTube does elsewhere, no extra you would like, no
+split of the blanks by kind. Where code cannot run, the runtime line reads: "not measured here:
+`hookscore.py` and a word count at 150 words a minute measure it where code runs", and the commands to
+run them come once the script is whole. Any message that names a file you made, even to say it has not
+changed ("I haven't changed `script.md`"), carries the files line, in the main page's words.
