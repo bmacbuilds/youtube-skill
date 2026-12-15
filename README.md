@@ -11,8 +11,27 @@ Part of the Ownbox Free Skills Library: https://www.ownbox.io/free-skills
 3. **Answer my comments.** Paste them in.
 4. **Show me what YouTube can do.**
 
-Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/youtube-skill/v1.5.2/youtube/SKILL.md
+Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/youtube-skill/v1.5.3/youtube/SKILL.md
 
 **What it sends:** nothing to us. YouTube has no server, no account, no analytics and no tracking.
 
 Free and open source, by Brian MacDonald. Everything else, and how to install it in Claude Code: [MORE.md](MORE.md).
+
+<!-- Every command: written by Skill Lab's Kit (kit/command_list.py) from MORE.md. Change it there. -->
+## Every command
+
+YouTube is one skill, `/youtube`, and each of its 11 commands also works on its own: type the command, or say the words. In a chat with YouTube, say "help" to see this list.
+
+| Command | Or say |
+|---|---|
+| `/youtube-script` | Write a script for my next video |
+| `/youtube-package` | Write my title and thumbnail |
+| `/youtube-edit` | Find the cuts in my recording |
+| `/youtube-comment` | Reply to my YouTube comments |
+| `/youtube-plan` | Plan my week on YouTube |
+| `/youtube-viral` | Find the videos working in my niche |
+| `/youtube-retention` | Tell me where viewers leave |
+| `/youtube-shorts` | Find the Shorts in my video |
+| `/youtube-seo` | Write my description and tags |
+| `/youtube-chapters` | Write chapters from my transcript |
+| `/youtube-audit` | Audit my channel |
