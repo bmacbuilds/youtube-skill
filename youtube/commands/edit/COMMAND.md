@@ -16,8 +16,8 @@ python3 deadair.py transcript.srt              # srt, vtt or whisper json
 python3 deadair.py transcript.srt --floor 0.35 --json
 ```
 
-**If you cannot run code here** (a chat with no tools), say so once, read the timecodes in the transcript by hand and say it is by hand, and never show a score a tool did not produce;
-a time or a count you work out by hand says so. Offer the person the commands above to run themselves.
+**If you cannot run code here** (a chat with no tools), read the timecodes in the transcript by hand for the three things under "What it finds", show each gap's sum, label the list "checked by hand, not by the tool", and never show a score a tool did not produce;
+a time or a count you work out by hand says so.
 
 No transcript yet? Ask for one, or produce one first - `whisper`, `faster-whisper`, or the caption
 track YouTube generates on an unlisted upload all work. Do not guess at timings.

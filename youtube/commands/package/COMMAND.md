@@ -17,8 +17,20 @@ python3 title.py --title "..." --thumb "AI RAN IT"
 python3 title.py titles.txt            # one per line, ranked
 ```
 
-**If you cannot run code here** (a chat with no tools), say so once, check the title's length and the thumbnail's words by hand and say it is by hand, and never show a score a tool did not produce;
-a time or a count you work out by hand says so. Offer the person the commands above to run themselves.
+**If you cannot run code here** (a chat with no tools), do the tool's checks on every title by hand, and never show
+the tool's 0 to 100 number. The six checks, each a yes or a no:
+
+1. **Length:** count the characters. 60 or fewer passes. Past 40, show what a phone keeps (the first 40, cut back
+   to a whole word) and say whether the subject survives.
+2. **A number, a name or a date** is in it. When the person gave you one that fits, your pick carries it: never
+   pick a title with none over one that has.
+3. **No hype word** ("amazing", "insane", "best", "ultimate", "secret", "perfect", "complete", "everything").
+4. **No more than two words in all capitals.**
+5. **The first three words** are not all small ones ("the", "how", "why", "your", "this").
+6. **The thumbnail** shares no word with the title beyond small ones, and is three words or fewer.
+
+Rank the ten by how many checks each passes. Each title you show gets one line: "Checked by hand, not by the
+tool: 5 of 6. 58 characters; a phone keeps "I Tested 12 AI Video Editors. Only 2"; number yes (12, 2)."
 
 ## Before you write
 
@@ -44,8 +56,8 @@ a time or a count you work out by hand says so. Offer the person the commands ab
 
 ## Write ten, keep two
 
-Generate ten titles, run them all through `title.py`, show the user the top three with their scores
-and the specific issue on each. For the winner, write the thumbnail brief: the expression, the
+Generate ten titles, run them all through `title.py`, show the user the top three with their scores,
+or their check lines by hand, and the specific issue on each. Lead with the pick and its thumbnail words. For the winner, write the thumbnail brief: the expression, the
 framing, the three words, and what the background has to do to hold contrast at feed size.
 
 ## The gate

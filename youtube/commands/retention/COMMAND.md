@@ -15,8 +15,8 @@ python3 retention.py retention.csv --duration 600
 python3 retention.py retention.csv --transcript transcript.srt
 ```
 
-**If you cannot run code here** (a chat with no tools), say so once, read the curve from the numbers they paste, by hand, and say it is by hand, and never show a score a tool did not produce;
-a time or a count you work out by hand says so. Offer the person the commands above to run themselves.
+**If you cannot run code here** (a chat with no tools), read the curve from the numbers they paste, by hand, for the three problems below, show each sum, label it "checked by hand, not by the tool", and never show a score a tool did not produce;
+a time or a count you work out by hand says so.
 
 Getting the file: Studio -> a video -> Analytics -> Engagement -> the audience-retention chart ->
 the download icon -> "Audience retention".

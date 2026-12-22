@@ -34,6 +34,12 @@ Sort what the user pastes into four piles and say how many are in each before wr
    identical "thank you!" replies reads as automated because it is.
 4. **Bait** - do not reply. Say so and move on. Never write a comeback, however deserved.
 
+**Mark the buyers.** A comment that asks what something costs, whether they do a kind of work, or where they are,
+may be a customer. Put those first, marked "possible customer". Answer from the person's own facts, then add one
+inviting line made only of what they gave you (their business, their town, their price): "Yes, we do wedding
+cakes too. {{how to order}}". Never a price, an address, opening hours or a promise they did not give: leave a
+`{{blank}}` and ask for it.
+
 ## Writing the reply
 
 - Under 30 words. A long reply in a comment thread is a blog post nobody asked for.

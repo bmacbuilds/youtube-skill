@@ -12,8 +12,8 @@ description: >-
 python3 chapters.py transcript.srt --target 8
 ```
 
-**If you cannot run code here** (a chat with no tools), say so once, check every rule below by hand against the list and say it is by hand, and never show a score a tool did not produce;
-a time or a count you work out by hand says so. Offer the person the command above to run themselves.
+**If you cannot run code here** (a chat with no tools), check every rule below by hand against the list, label it "checked by hand, not by the tool", and never show a score a tool did not produce;
+a time or a count you work out by hand says so.
 
 ## The rules, which are not optional
 

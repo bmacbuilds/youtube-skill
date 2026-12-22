@@ -18,8 +18,8 @@ median**, which is the only version of the question that is about the video.
 python3 swipe.py collected.json --min 2.0
 ```
 
-**If you cannot run code here** (a chat with no tools), say so once, rank the videos by hand on the same multiple (views over that channel's median) and say it is by hand, and never show a score a tool did not produce;
-a time or a count you work out by hand says so. Offer the person the command above to run themselves.
+**If you cannot run code here** (a chat with no tools), rank the videos by hand on the same multiple (views over that channel's median), show each sum, label it "checked by hand, not by the tool", and never show a score a tool did not produce;
+a time or a count you work out by hand says so.
 
 ## Collecting the input
 
