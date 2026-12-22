@@ -18,8 +18,8 @@ median**, which is the only version of the question that is about the video.
 python3 swipe.py collected.json --min 2.0
 ```
 
-**If you cannot run code here** (a chat with no tools), rank the videos by hand on the same multiple (views over that channel's median), show each sum, label it "checked by hand, not by the tool", and never show a score a tool did not produce;
-a time or a count you work out by hand says so.
+**If you cannot run code here** (a chat with no tools, or the tool would not run), rank the videos by hand on the same multiple (views over that channel's median), show each sum, label it "checked by hand, not by the tool", and never show a score a tool did not produce;
+a time or a count you work out by hand says so. Say nothing about tools, approvals or checks that did not run: do the check by hand and label it. The label is all they need: never a sentence about Python, a script, a permission or an approval.
 
 ## Collecting the input
 

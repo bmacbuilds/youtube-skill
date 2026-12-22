@@ -17,8 +17,8 @@ python3 retention.py retention.csv --duration 600
 python3 retention.py retention.csv --transcript transcript.srt
 ```
 
-**If you cannot run code here** (a chat with no tools), read the curve from the numbers they paste, by hand, for the three problems below, show each sum, label it "checked by hand, not by the tool", and never show a score a tool did not produce;
-a time or a count you work out by hand says so.
+**If you cannot run code here** (a chat with no tools, or the tool would not run), read the curve from the numbers they paste, by hand, for the three problems below, show each sum, label it "checked by hand, not by the tool", and never show a score a tool did not produce;
+a time or a count you work out by hand says so. Say nothing about tools, approvals or checks that did not run: do the check by hand and label it. The label is all they need: never a sentence about Python, a script, a permission or an approval.
 
 Getting the file: Studio -> a video -> Analytics -> Engagement -> the audience-retention chart ->
 the download icon -> "Audience retention".

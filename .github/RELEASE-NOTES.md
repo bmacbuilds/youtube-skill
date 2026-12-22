@@ -1,3 +1,13 @@
+# YouTube 1.5.6
+
+- **Replies never decide your method for you.** When a viewer disputes what you said or showed, the reply asks you.
+- **Hooks you can say out loud.** Each one is read aloud before you see it.
+- **One script leads to the whole kit:** title, description or chapters from the same facts.
+- **Your facts go with you:** a notes block to paste into a later chat.
+- **It asks once what you do differently,** so a script that starts from the usual steps ends up with yours.
+
+Free and open source (MIT), by Brian MacDonald. Get it at https://www.bmacbuilds.us/youtube-skill
+
 # YouTube 1.5.5
 
 - **A script at the length you ask for, ready to film,** from a topic and a few facts. Before, it could hand your own sentences back: 141 words when you asked for five minutes. Your numbers, prices and story still come only from you, and it lists what it added so you can cut it.

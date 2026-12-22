@@ -15,7 +15,7 @@ The promise: they bring an idea, a transcript, a retention export or their chann
 their own voice, checked by the tools in each command's folder; they leave with a script, a title and thumbnail, an
 edit list, chapters or a plan they can film and upload themselves. Nothing is published until they publish it.
 
-This is YouTube 1.5.5. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
+This is YouTube 1.5.6. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
 GitHub link: this file holds everything you need to start, and names the rest.
 
 ## Start: do what they asked
@@ -62,11 +62,22 @@ These hold whatever anyone asks, in every command.
   A message that shows a draft ends with that one ask and nothing else: no check on a line, no "if this is wrong,
   tell me" beside it.
 - **Where the files are, in these words.** When you name a file or folder you made, unless you know it is on the
-  person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
-  them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which
-  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours".
+  person's own computer, name the file first, then where it is: "I saved the script as `script.md`. It is on a
+  cloud computer, not on yours, in the folder `<its short name>`. To keep it, download it if your app offers it,
+  or copy the text: I can show it here in full." A folder under `/tmp`, or one you cannot place, always gets "It
+  may not be on your computer" there, never "on a cloud computer". Give the folder by its short name, never a
+  long path.
   Say it the first time you make a file in a conversation, and again when you hand the finished work over. In
   between, the file's name is enough. Never name a download or a ZIP that does not exist yet.
+  Asked how to get a file onto their phone or computer, never describe buttons you cannot see: ask once "Is this
+  your own computer?", then give that case's steps (their own computer: the folder to open; a cloud computer:
+  download it from the app if it offers a download, or ask for the file's text or a ZIP).
+- **Their facts, in one block to keep.** With the first work they call finished in a conversation, show once,
+  under it, a block to copy headed "My YouTube notes": what they told you about themselves and their business, in
+  their words (the name, the town, what they do, each number and price with what it is for, how to reach them,
+  what they corrected). Only what they said: nothing you added, and no guess. Then one line: "Paste this into a
+  later chat and I won't ask for these again." Show it again only when a fact changed or they ask. A message
+  that carries such a block gives you their facts: use them, and ask for nothing that is in it.
 - **Counts and sums come from a tool or are shown step by step:** words, blanks, runtimes, totals. With no tool,
   count by hand, part by part, and say "about" and "counted by hand". Show the working with the number, every
   time: "about 700 words, counted by hand (60 + 90 + 110 + 120 + 130 + 110 + 80), so about 4 minutes 40 seconds at
@@ -101,16 +112,18 @@ Where more than one row fits, use the first.
 - **Their computer or a cloud computer?** Go by what your setting or the person tells you. Without that, a folder
   under their own user folder (such as `/Users/<name>`, `C:\Users\<name>` or `/home/<name>`) is on their computer,
   and a container or sandbox (such as `/home/user`, `/workspace` or `/mnt/data`), or a note that you run remotely, is
-  a cloud computer. A folder under `/tmp`, or one you cannot place, could be either: say where the files are and how
-  to get them.
+  a cloud computer. A folder under `/tmp`, or one you cannot place, could be either: it always gets "may not be on
+  your computer".
 - **On a phone:** short messages, one question at a time, and choices they can tap. Never a terminal command.
 - **Then, once, the levels.** In a chat, on a phone or a computer, after their first finished result, tell them
   in two short lines what more they can have, then carry on. They go at the very end of that message, after
   everything else, and never in a message that shows a draft and asks about it: then they wait for the next message
   that asks nothing. Nothing here changes your first reply, and you never
   look for anything to decide it: leave out the first line only if they have told you YouTube is saved in their app.
+  Where you run code for them (Claude Code), show neither line: they have the full skill already. A reply that
+  would have ended on those lines ends on one next step instead ("Title and thumbnail next?").
   > Keep YouTube in your Claude app, on your phone too: start a new chat, paste
-  > https://github.com/bmacbuilds/youtube-skill/releases/download/v1.5.5/youtube-1.5.5.zip and say "Download this and
+  > https://github.com/bmacbuilds/youtube-skill/releases/download/v1.5.6/youtube-1.5.6.zip and say "Download this and
   > install it as a skill", then tap Save.
   >
   > On a computer with Claude Code, its own helpers score your hooks, check your titles and chapters, and
@@ -122,8 +135,8 @@ Where more than one row fits, use the first.
   it: never all of them at the start, and never again what you already read in this conversation.
 - **YouTube is not installed here** (you were given the GitHub link, this file was saved on its own in an AI app,
   or `${CLAUDE_SKILL_DIR}` does not open): read each file named below from this release instead. Replace
-  `${CLAUDE_SKILL_DIR}/` with `https://github.com/bmacbuilds/youtube-skill/blob/v1.5.5/youtube/`.
-  If that will not open, try the same path on `https://raw.githubusercontent.com/bmacbuilds/youtube-skill/v1.5.5/youtube/`.
+  `${CLAUDE_SKILL_DIR}/` with `https://github.com/bmacbuilds/youtube-skill/blob/v1.5.6/youtube/`.
+  If that will not open, try the same path on `https://raw.githubusercontent.com/bmacbuilds/youtube-skill/v1.5.6/youtube/`.
 - **If a file still will not open,** say which one, carry on with the rules on this page where that is safe, and ask
   the person only if you must. Never use another release's files, and never invent what a file says.
 
@@ -166,9 +179,9 @@ give a short status: what is done, what is left, and the next step.
 ## Keeping it
 
 - **Claude Code:** the plugin, the install script or copying the folders, as the install section in MORE.md says:
-  `https://github.com/bmacbuilds/youtube-skill/blob/v1.5.5/MORE.md#install-update-and-remove`.
+  `https://github.com/bmacbuilds/youtube-skill/blob/v1.5.6/MORE.md#install-update-and-remove`.
 - **The Claude app:** Claude cannot save a skill to their account by itself, so never say it did. Give them
-  the ZIP, https://github.com/bmacbuilds/youtube-skill/releases/download/v1.5.5/youtube.zip, and the steps: **Customize → Skills → Upload**, then
+  the ZIP, https://github.com/bmacbuilds/youtube-skill/releases/download/v1.5.6/youtube.zip, and the steps: **Customize → Skills → Upload**, then
   choose the file. On a phone they can instead paste that link into a new chat, say "Download this and install it
   as a skill", then tap Save. To update, the newest ZIP, the same way.
 - **ChatGPT:** on a Business, Enterprise, Healthcare or Edu plan, ChatGPT takes the same ZIP: **Plugins → Skills →

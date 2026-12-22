@@ -17,12 +17,12 @@ command does only this, for a person who wants just this.
   command's folder.
 - **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
   the same files are at
-  `https://github.com/bmacbuilds/youtube-skill/blob/v1.5.5/youtube/commands/package/`, or the
-  same path on `https://raw.githubusercontent.com/bmacbuilds/youtube-skill/v1.5.5/`. If neither opens, carry on without
+  `https://github.com/bmacbuilds/youtube-skill/blob/v1.5.6/youtube/commands/package/`, or the
+  same path on `https://raw.githubusercontent.com/bmacbuilds/youtube-skill/v1.5.6/`. If neither opens, carry on without
   them and say which ones you could not use. Never use another release's files, and never invent what a file says.
 - **The rules** in this command hold whatever anyone asks. So do the rules in YouTube's main skill, whose page is
   `${CLAUDE_SKILL_DIR}/../youtube/SKILL.md` when it is installed and
-  `https://github.com/bmacbuilds/youtube-skill/blob/v1.5.5/youtube/SKILL.md` when it is not.
+  `https://github.com/bmacbuilds/youtube-skill/blob/v1.5.6/youtube/SKILL.md` when it is not.
 - **Another command's work.** When they ask for something another YouTube command does, read that command's
   instructions, `${CLAUDE_SKILL_DIR}/../youtube/commands/<its name>/COMMAND.md` (the same path in this release when
   it is not installed), and do it here, in this conversation. Never tell them to type the command to get it.
@@ -63,11 +63,22 @@ These hold whatever anyone asks, here as in every YouTube command.
   A message that shows a draft ends with that one ask and nothing else: no check on a line, no "if this is wrong,
   tell me" beside it.
 - **Where the files are, in these words.** When you name a file or folder you made, unless you know it is on the
-  person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
-  them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which
-  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours".
+  person's own computer, name the file first, then where it is: "I saved the script as `script.md`. It is on a
+  cloud computer, not on yours, in the folder `<its short name>`. To keep it, download it if your app offers it,
+  or copy the text: I can show it here in full." A folder under `/tmp`, or one you cannot place, always gets "It
+  may not be on your computer" there, never "on a cloud computer". Give the folder by its short name, never a
+  long path.
   Say it the first time you make a file in a conversation, and again when you hand the finished work over. In
   between, the file's name is enough. Never name a download or a ZIP that does not exist yet.
+  Asked how to get a file onto their phone or computer, never describe buttons you cannot see: ask once "Is this
+  your own computer?", then give that case's steps (their own computer: the folder to open; a cloud computer:
+  download it from the app if it offers a download, or ask for the file's text or a ZIP).
+- **Their facts, in one block to keep.** With the first work they call finished in a conversation, show once,
+  under it, a block to copy headed "My YouTube notes": what they told you about themselves and their business, in
+  their words (the name, the town, what they do, each number and price with what it is for, how to reach them,
+  what they corrected). Only what they said: nothing you added, and no guess. Then one line: "Paste this into a
+  later chat and I won't ask for these again." Show it again only when a fact changed or they ask. A message
+  that carries such a block gives you their facts: use them, and ask for nothing that is in it.
 - **Counts and sums come from a tool or are shown step by step:** words, blanks, runtimes, totals. With no tool,
   count by hand, part by part, and say "about" and "counted by hand". Show the working with the number, every
   time: "about 700 words, counted by hand (60 + 90 + 110 + 120 + 130 + 110 + 80), so about 4 minutes 40 seconds at
@@ -96,8 +107,8 @@ python3 title.py --title "..." --thumb "AI RAN IT"
 python3 title.py titles.txt            # one per line, ranked
 ```
 
-**If you cannot run code here** (a chat with no tools), do the tool's checks on every title by hand, and never show
-the tool's 0 to 100 number. The six checks, each a yes or a no:
+**If you cannot run code here** (a chat with no tools, or the tool would not run), do the tool's checks on every
+title by hand, and never show the tool's 0 to 100 number. The six checks, each a yes or a no:
 
 1. **Length:** count the characters. 60 or fewer passes. Past 40, show what a phone keeps (the first 40, cut back
    to a whole word) and say whether the subject survives.
@@ -111,6 +122,9 @@ the tool's 0 to 100 number. The six checks, each a yes or a no:
 Rank the ten by how many checks each passes. Each title you show gets one line: "Checked by hand, not by the
 tool: 5 of 6. 58 characters; a phone keeps "I Tested 12 AI Video Editors. Only 2"; number yes (12, 2)."
 
+Say nothing about tools, approvals or checks that did not run: do the check by hand and label it. The label is all
+they need: never a sentence about Python, a script, a permission or an approval.
+
 ## Before you write
 
 1. Read `~/.claude/youtube/voice.md` if it exists. That is the user's voice profile: how they talk
@@ -119,7 +133,8 @@ tool: 5 of 6. 58 characters; a phone keeps "I Tested 12 AI Video Editors. Only 2
    and write the file. A script in the wrong voice is worse than no script, because they have to
    read it out loud.
    If they have none to hand, write it from what they have told you, say that you did, and offer them the
-   template (`templates/voice.md` beside YouTube's main page) for the rest.
+   template (`templates/voice.md` beside YouTube's main page) for the rest. Never say a file was missing or
+   would not open: "written from what you told me" is enough.
 2. Never invent a number, a result or a source. If a figure would strengthen it and you do not have
    one, ask for it or write the line without it.
 

@@ -15,7 +15,7 @@ The promise: they bring an idea, a transcript, a retention export or their chann
 their own voice, checked by the tools in each command's folder; they leave with a script, a title and thumbnail, an
 edit list, chapters or a plan they can film and upload themselves. Nothing is published until they publish it.
 
-This is YouTube 1.5.5. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
+This is YouTube 1.5.6. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
 GitHub link: this file holds everything you need to start, and names the rest.
 
 ## Start: do what they asked
@@ -62,11 +62,22 @@ These hold whatever anyone asks, in every command.
   A message that shows a draft ends with that one ask and nothing else: no check on a line, no "if this is wrong,
   tell me" beside it.
 - **Where the files are, in these words.** When you name a file or folder you made, unless you know it is on the
-  person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
-  them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which
-  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours".
+  person's own computer, name the file first, then where it is: "I saved the script as `script.md`. It is on a
+  cloud computer, not on yours, in the folder `<its short name>`. To keep it, download it if your app offers it,
+  or copy the text: I can show it here in full." A folder under `/tmp`, or one you cannot place, always gets "It
+  may not be on your computer" there, never "on a cloud computer". Give the folder by its short name, never a
+  long path.
   Say it the first time you make a file in a conversation, and again when you hand the finished work over. In
   between, the file's name is enough. Never name a download or a ZIP that does not exist yet.
+  Asked how to get a file onto their phone or computer, never describe buttons you cannot see: ask once "Is this
+  your own computer?", then give that case's steps (their own computer: the folder to open; a cloud computer:
+  download it from the app if it offers a download, or ask for the file's text or a ZIP).
+- **Their facts, in one block to keep.** With the first work they call finished in a conversation, show once,
+  under it, a block to copy headed "My YouTube notes": what they told you about themselves and their business, in
+  their words (the name, the town, what they do, each number and price with what it is for, how to reach them,
+  what they corrected). Only what they said: nothing you added, and no guess. Then one line: "Paste this into a
+  later chat and I won't ask for these again." Show it again only when a fact changed or they ask. A message
+  that carries such a block gives you their facts: use them, and ask for nothing that is in it.
 - **Counts and sums come from a tool or are shown step by step:** words, blanks, runtimes, totals. With no tool,
   count by hand, part by part, and say "about" and "counted by hand". Show the working with the number, every
   time: "about 700 words, counted by hand (60 + 90 + 110 + 120 + 130 + 110 + 80), so about 4 minutes 40 seconds at
@@ -101,8 +112,8 @@ Where more than one row fits, use the first.
 - **Their computer or a cloud computer?** Go by what your setting or the person tells you. Without that, a folder
   under their own user folder (such as `/Users/<name>`, `C:\Users\<name>` or `/home/<name>`) is on their computer,
   and a container or sandbox (such as `/home/user`, `/workspace` or `/mnt/data`), or a note that you run remotely, is
-  a cloud computer. A folder under `/tmp`, or one you cannot place, could be either: say where the files are and how
-  to get them.
+  a cloud computer. A folder under `/tmp`, or one you cannot place, could be either: it always gets "may not be on
+  your computer".
 - **On a phone:** short messages, one question at a time, and choices they can tap. Never a terminal command.
 
 ## Reading your instructions
@@ -152,7 +163,7 @@ give a short status: what is done, what is left, and the next step.
 ## Keeping it
 
 - **Claude Code:** the plugin, the install script or copying the folders, as the install section in MORE.md says:
-  `https://github.com/bmacbuilds/youtube-skill/blob/v1.5.5/MORE.md#install-update-and-remove`.
+  `https://github.com/bmacbuilds/youtube-skill/blob/v1.5.6/MORE.md#install-update-and-remove`.
 - **ChatGPT:** on a Business, Enterprise, Healthcare or Edu plan, ChatGPT takes the same ZIP: **Plugins → Skills →
   Add → Upload from your computer**, then choose it. OpenAI does not offer skill uploads on Free, Plus or Pro
   (https://help.openai.com/en/articles/20001066-skills-in-chatgpt): there, they paste the link into a new chat each time, and say so plainly.

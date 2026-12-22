@@ -18,9 +18,9 @@ python3 hookscore.py hooks.txt              # rank your hook options
 python3 hookscore.py --hook "one line"      # score a single one
 ```
 
-**If you cannot run code here** (a chat with no tools), do the tool's five checks on each hook by hand, and count
-the script's words by hand, beat by beat. Never show the tool's 0 to 100 number, or its STRONG, WORKABLE or WEAK. The
-five checks, each a yes or a no:
+**If you cannot run code here** (a chat with no tools, or the tool would not run), do the tool's five checks on
+each hook by hand, and count the script's words by hand, beat by beat. Never show the tool's 0 to 100 number, or
+its STRONG, WORKABLE or WEAK. The five checks, each a yes or a no:
 
 1. **Specific:** it holds a number, an amount, a length of time or a named thing, and no hype word ("amazing",
    "insane", "best", "secret", "ultimate").
@@ -33,9 +33,22 @@ five checks, each a yes or a no:
 5. **Short:** 9 to 24 words. Show the count.
 
 Each hook gets one line: "Checked by hand, not by the tool: 4 of 5. Specific yes (12, a month), you yes, stakes no,
-open question yes (which), 17 words." "You", "stakes" and "open question" need only wording, so rewrite a hook
-until it passes them; "specific" needs a fact of theirs, so ask for it if they gave none. Say nothing about tools or checks before
-the work: the label on each check line is all they need.
+open question yes (which), 17 words. Said aloud: yes." "You", "stakes" and "open question" need only wording, so
+rewrite a hook until it passes them; "specific" needs a fact of theirs, so ask for it if they gave none.
+
+**Say nothing about tools, approvals or checks that did not run: do the check by hand and label it.** The label on
+each line is all they need: never a sentence about Python, a script, a permission or an approval, above the hooks
+or under them.
+
+**Then say it aloud,** with the tool or by hand. The checks count words, and a hook is spoken. Say each hook the
+way this person would say it to one viewer. If nobody would say that sentence, it is not ready, whatever it
+scored: write it again in plain spoken order, keeping their facts, and check the new words. Never bend a sentence
+to get a check word in.
+
+- Fails: "Which of your 12 AI video editors can waste a month?" Five of five, and nobody talks like that.
+- Passes: "Don't waste your money on AI video editors. I tested 12 for a month. Which two were worth paying for?"
+
+Every hook you show has passed this test: its line ends "Said aloud: yes."
 
 ## Before you write
 
@@ -58,10 +71,11 @@ the work: the label on each check line is all they need.
 4. **Write to the length.** Use the length they asked for; if they named none, write about 5 minutes and say so.
    Spoken words run about 150 a minute, so 5 minutes is about 750 words, and "4 to 5 minutes" is 600 to 750. Count
    only what is said, never the ON SCREEN lines or headings. Share the words out between the beats before you
-   write, and count them after. A draft more than a tenth short is not finished: add teaching beats of your own
-   (see "The body") until it is there. Never pad a line to reach a count, and never stretch with a fact they did
-   not give. When only their own story can fill the time, say how long it honestly runs and ask for the part that
-   would add most.
+   write, and count them after. Where you can run a command, save the script and count its spoken lines with
+   one (`grep -v -e '^#' -e '^\[ON' script.md | wc -w`); count by hand only where you cannot. A draft more than a
+   tenth short is not finished: add teaching beats of your own (see "The body") until it is there. Never pad a
+   line to reach a count, and never stretch with a fact they did not give. When only their own story can fill the
+   time, say how long it honestly runs and ask for the part that would add most.
 
 ## The shape
 
@@ -75,7 +89,8 @@ click the title promised, open a question the viewer cannot close, and prove the
    words, reads "not scored" until `hookscore.py` scores those words. Where code
    cannot run, still write all five, check each by hand as above, and show the best two, each with its
    formula and its check line. The words around their facts are yours: a hook that only repeats their
-   sentence, or answers its own question, is not a hook yet.
+   sentence, or answers its own question, is not a hook yet. Neither is one nobody would say: every hook
+   you show has passed "Then say it aloud", above, whatever it scored.
    **If all five score WEAK** (under 55, or by hand none passes four of the five), the idea is missing something a hook needs, not the
    wording: say which property scored lowest across them (most often a number or a name), ask the
    person for that one thing (the result, the figure, who it happened to), and write five more
@@ -95,8 +110,9 @@ click the title promised, open a question the viewer cannot close, and prove the
    cannot do without (`{{why the third editor failed}}`): never where a line of yours would do, never a
    plausible detail in its place, and never a count of things they did not count ("three reasons", "four
    tests"). When the video teaches a job and they gave no steps, teach the usual way, as steps for the viewer,
-   and say in the "I added" line that the steps are the usual ones, not theirs. When they give theirs, theirs
-   replace them.
+   and say in the "I added" line that the steps are the usual ones, not theirs. A usual step carries no measure
+   of yours (a size, a temperature, a time, an amount): "leave some extra on every side", never "3 inches". When
+   they give theirs, theirs replace them.
 4. **The payoff.** Deliver the thing the hook promised, explicitly, and say that you are delivering
    it: "that is the prompt". Say where something is ("it is in the description") only if they told
    you it will be there; otherwise leave a `{{blank}}` for where it goes.
@@ -112,7 +128,8 @@ click the title promised, open a question the viewer cannot close, and prove the
 - the script, beat by beat, to the length asked, opening on the best hook, with `[ON SCREEN: ...]` on every beat
 - the two best hooks with their scored panels, or their check lines by hand
 - the runtime line: the words counted (by a tool, or by hand beat by beat with the sum shown), the minutes at
-  150 words a minute, and the length they asked for. Never "about 4 to 5 minutes" with no count
+  150 words a minute, and the length they asked for. Never "about 4 to 5 minutes" with no count, and never two
+  totals: add the parts up first, then write the one number
 - one line naming which formula the winning hook used and why it fits this idea
 - one line, "I added:", naming all the beats and lines in this script that are yours, for them to cut
 
@@ -123,11 +140,23 @@ copies, and the last line of every run is the question: **ship it, or change it?
 is still unfilled, that question waits: ask for the blank instead, one at a time, and ask ship it or
 change it once the script is whole.
 
+**Two messages end on a different ask, in place of ship it or change it:**
+
+- **A first draft that taught the usual steps** (they gave none of their own), with no blank open, asks once:
+  "These are the usual steps. What do you do differently?" Their way then replaces the usual one in those beats.
+  Ask it once only: whatever they answer, the next message ends on ship it, or change it.
+- **The final** ends on one next step, in one line: "Next, from these same facts: the title and thumbnail, the
+  description, or the chapters?" Do the one they pick as its own page says (`../package/COMMAND.md`,
+  `../seo/COMMAND.md`, `../chapters/COMMAND.md`), from the script and what they already told you: ask again for
+  nothing they gave.
+
 **The whole script is shown twice: the first draft, and the final.** The script is the part they need, so it is
-shown whole, however long, starting at its title and its hook: no channel, format, goal or length lines above it.
+shown whole, however long, starting at its title and its hook: no channel, format, goal or length lines above it,
+and no line saying it is written or on its way.
 That message holds only these, in this order: the script, the two hooks with their
 panels or check lines, the runtime line, the formula line, the "I added" line, the files line (the first time you
-make a file, and with the final: the main page's words), and its one ask. Before you send, read that ask: if "and"
+make a file, and with the final: the main page's words), with the final their notes block (the rule
+"Their facts, in one block to keep"), and its one ask. Before you send, read that ask: if "and"
 joins two things to tell you ("which one, and what went wrong"), send only the first.
 
 **After a change, show only the beats that changed,** each under its heading, then the runtime line and the one
@@ -135,6 +164,6 @@ ask. Never the whole script again until they ask for it or for the final. Where 
 the whole script.
 
 Nothing else in either message: no "if you'd rather" line, no filming tips, no review of the script, no links,
-nothing on what YouTube does elsewhere, no command for them to run, and no split of the blanks by kind. A script
-that was whole stays whole: to get more of their story into it, ask one question under it, never a new `{{blank}}`
-inside it.
+nothing on what YouTube does elsewhere beyond the final's one next step, no command for them to run, and no
+split of the blanks by kind. A script that was whole stays whole: to get more of their story into it, ask one
+question under it, never a new `{{blank}}` inside it.

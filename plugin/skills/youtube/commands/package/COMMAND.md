@@ -19,8 +19,8 @@ python3 title.py --title "..." --thumb "AI RAN IT"
 python3 title.py titles.txt            # one per line, ranked
 ```
 
-**If you cannot run code here** (a chat with no tools), do the tool's checks on every title by hand, and never show
-the tool's 0 to 100 number. The six checks, each a yes or a no:
+**If you cannot run code here** (a chat with no tools, or the tool would not run), do the tool's checks on every
+title by hand, and never show the tool's 0 to 100 number. The six checks, each a yes or a no:
 
 1. **Length:** count the characters. 60 or fewer passes. Past 40, show what a phone keeps (the first 40, cut back
    to a whole word) and say whether the subject survives.
@@ -34,6 +34,9 @@ the tool's 0 to 100 number. The six checks, each a yes or a no:
 Rank the ten by how many checks each passes. Each title you show gets one line: "Checked by hand, not by the
 tool: 5 of 6. 58 characters; a phone keeps "I Tested 12 AI Video Editors. Only 2"; number yes (12, 2)."
 
+Say nothing about tools, approvals or checks that did not run: do the check by hand and label it. The label is all
+they need: never a sentence about Python, a script, a permission or an approval.
+
 ## Before you write
 
 1. Read `~/.claude/youtube/voice.md` if it exists. That is the user's voice profile: how they talk
@@ -42,7 +45,8 @@ tool: 5 of 6. 58 characters; a phone keeps "I Tested 12 AI Video Editors. Only 2
    and write the file. A script in the wrong voice is worse than no script, because they have to
    read it out loud.
    If they have none to hand, write it from what they have told you, say that you did, and offer them the
-   template (`templates/voice.md` beside YouTube's main page) for the rest.
+   template (`templates/voice.md` beside YouTube's main page) for the rest. Never say a file was missing or
+   would not open: "written from what you told me" is enough.
 2. Never invent a number, a result or a source. If a figure would strengthen it and you do not have
    one, ask for it or write the line without it.
 

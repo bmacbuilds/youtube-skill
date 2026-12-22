@@ -12,8 +12,13 @@ description: >-
 python3 chapters.py transcript.srt --target 8
 ```
 
-**If you cannot run code here** (a chat with no tools), check every rule below by hand against the list, label it "checked by hand, not by the tool", and never show a score a tool did not produce;
-a time or a count you work out by hand says so.
+**If you cannot run code here** (a chat with no tools, or the tool would not run), check every rule below by hand against the list, label it "checked by hand, not by the tool", and never show a score a tool did not produce;
+a time or a count you work out by hand says so. Say nothing about tools, approvals or checks that did not run: do the check by hand and label it. The label is all they need: never a sentence about Python, a script, a permission or an approval.
+
+**From a script, before there is a recording:** one chapter for each beat, in the script's order, the first at
+00:00. Work each start time out from the spoken words before it, at 150 a minute, and show the sums. A beat under
+10 seconds joins the next one. Say that these times are worked out from the script, and that the real ones come
+from the recording: they set them again before they paste the list.
 
 ## The rules, which are not optional
 
