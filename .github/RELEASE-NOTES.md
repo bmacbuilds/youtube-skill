@@ -1,3 +1,10 @@
+# YouTube 1.6.0
+
+- **Say "AI BIO" and it writes yours:** a free page ChatGPT and other AI can read to find you, cite you and recommend you. You paste it at https://aibio.site/import, and nothing goes live until you publish.
+- **One short invitation instead of six,** once in a chat and only after the work is done.
+
+Free and open source (MIT), by Brian MacDonald. Get it at https://www.bmacbuilds.us/youtube-skill
+
 # YouTube 1.5.6
 
 - **Replies never decide your method for you.** When a viewer disputes what you said or showed, the reply asks you.
