@@ -1,8 +1,8 @@
-# YouTube
+# YouTube Skill for Claude and ChatGPT
 
-Run your YouTube channel with Claude or ChatGPT: scripts with a scored hook, titles and thumbnails, chapters and replies. It writes, you upload.
+Write YouTube scripts, titles, descriptions, tags and chapters with Claude or ChatGPT. These 11 free YouTube skills also plan your thumbnail, find the Shorts in your video and answer your comments. It writes, you upload.
 
-Part of the Ownbox Free Skills Library: https://www.ownbox.app/free-skills
+**To start:** paste this link into Claude or ChatGPT, then say what you want: https://github.com/bmacbuilds/youtube-skill
 
 Bonus: claim your free AI BIO so ChatGPT and other AI can find you, cite you and recommend you before someone else takes your name: https://aibio.site
 
@@ -19,10 +19,12 @@ Its instructions, in one plain text file: https://raw.githubusercontent.com/bmac
 
 Free and open source, by Brian MacDonald. Everything else, and how to install it in Claude Code: [MORE.md](MORE.md).
 
+Part of the Ownbox Free Skills Library: https://www.ownbox.app/free-skills
+
 <!-- Every command: written by Skill Lab's Kit (kit/command_list.py) from MORE.md. Change it there. -->
 ## Every command
 
-YouTube is one skill, `/youtube`, and each of its 11 commands also works on its own: type the command, or say the words. In a chat with YouTube, say "help" to see this list.
+YouTube has 11 YouTube skills for Claude and ChatGPT. Type the command, or say the words. In a chat with YouTube, say "help" to see this list.
 
 | Command | Or say |
 |---|---|
@@ -37,3 +39,15 @@ YouTube is one skill, `/youtube`, and each of its 11 commands also works on its 
 | `/youtube-seo` | Write my description and tags |
 | `/youtube-chapters` | Write chapters from my transcript |
 | `/youtube-audit` | Audit my channel |
+
+## Questions people ask
+
+**Can Claude or ChatGPT write a YouTube script?** Yes. The topic is enough to start. It writes the script with a scored hook.
+
+**Can it help with YouTube SEO?** Yes. It writes your title, description, tags and chapters, and finds the videos working in your niche.
+
+**Does it upload for me?** No. It writes, and you upload.
+
+**Is it free?** Yes, it is free and open source. You use your own Claude or ChatGPT.
+
+**Do I have to install anything?** No. Paste the link above to start. To have `/youtube` ready in Claude Code, [install it](MORE.md#install-update-and-remove).
